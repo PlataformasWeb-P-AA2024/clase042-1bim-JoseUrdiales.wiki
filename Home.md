@@ -1,4 +1,4 @@
-# Instalar couchDB en el sistema y con docker
+# Instalar couchDB en el sistema
 ## 1. Intalar en el sistema
 ### 1.1 Instalamos la dependencia
 
@@ -43,6 +43,19 @@ y nos debe salir un output similar a este
     "name":"The Apache Software Foundation"
   }
 }`
+### 1.6 Activar o desactivar
+activar y desactivar en el sistema
+
+![imagen](https://github.com/PlataformasWeb-P-AA2024/clase042-1bim-JoseUrdiales/assets/49536509/2cfb8a34-7c43-4e8a-ba86-92680273b364)
+
+activar y desactivar en el docker
+
+![imagen](https://github.com/PlataformasWeb-P-AA2024/clase042-1bim-JoseUrdiales/assets/49536509/b3923979-7eb7-4226-8e81-fc14838c1575)
+
+### 1.7 visualizacion de couchDB
+
+![imagen](https://github.com/PlataformasWeb-P-AA2024/clase042-1bim-JoseUrdiales/assets/49536509/fd9e9372-f509-4c80-8229-240429cee174)
+
 
 
 
